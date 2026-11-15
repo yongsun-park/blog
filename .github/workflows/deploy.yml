@@ -29,7 +29,8 @@ jobs:
       - name: Set up Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: 'latest'
+          # Pin the version verified with LoveIt; 0.170 requires external Dart Sass.
+          hugo-version: '0.157.0'
           extended: true
       - name: Build site
         run: hugo --minify
