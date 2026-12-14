@@ -2,7 +2,7 @@
 title = 'GPT-6.3-Astra는 어떻게 공간을 학습했을까요?'
 date = '2026-12-14T06:56:00+09:00'
 draft = false
-tags = ['Tech Layers', 'GPT-6.3-Astra', '공간 지능', 'CAD', 'EDA', 'YouTube']
+tags = ['모루밋 MORUMIT', 'GPT-6.3-Astra', '공간 지능', 'CAD', 'EDA', 'YouTube']
 categories = ['AI', 'EDA']
 description = 'GPT-6.3-Astra가 어떻게 공간을 학습했는지 추측하는 글을 보고, 이를 설명하는 영상을 만들었습니다.'
 
@@ -23,7 +23,7 @@ Astra의 공간 인식 능력이 너무 좋아서 '어떻게 이렇게 공간을
 
 그래서 SNS를 뒤지다가 글 하나를 발견했는데, 꽤 그럴싸한 것 같아서 이걸 바탕으로 영상을 만들어 봤습니다.
 
-그리고 영상을 만든 김에 Tech Layers라는 유튜브 채널을 하나 만들었습니다.
+그리고 영상을 만든 김에 [모루밋 MORUMIT](https://www.youtube.com/@Morumit)이라는 유튜브 채널을 하나 만들었습니다.
 
 이 모든 걸 GPT-6.3-Astra와 함께 했네요.
 
